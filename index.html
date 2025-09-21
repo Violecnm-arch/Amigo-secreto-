@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Amigo Secreto - VioletDev</title>
+    <meta name="description" content="Juego de Amigo Secreto - genera asignaciones aleatorias con estilo neon." />
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@200;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a class="logo">VIOLET<span>DEV</span></a>
+    </nav>
+
+    <main class="hero">
+        <section class="hero-left">
+            <div class="panel">
+                <h1>Amigo Secreto</h1>
+                <p class="lead">Agrega participantes, genera las asignaciones y revela tu asignado de forma privada.</p>
+
+                <div class="controls">
+                    <input id="nameInput" type="text" placeholder="Nombre del participante" aria-label="Nombre del participante" />
+                    <button id="addBtn" class="btn">Añadir</button>
+                </div>
+
+                <div class="participants-area">
+                    <h3>Participantes</h3>
+                    <ul id="participantsList" class="list"></ul>
+                </div>
+
+                <div class="actions">
+                    <button id="shuffleBtn" class="btn btn-primary">Generar asignaciones</button>
+                    <button id="exportBtn" class="btn">Exportar CSV</button>
+                    <button id="resetBtn" class="btn">Borrar todo</button>
+                </div>
+
+                <div class="results-area" aria-live="polite">
+                    <h3>Resultados</h3>
+                    <div id="resultsList" class="results-list">
+                        <!-- Se llenan con JS tras generar asignaciones -->
+                    </div>
+                </div>
+
+                <small class="hint">Consejo: pulsa "Revelar" solo tú para ver a quién te tocó.</small>
+            </div>
+        </section>
+
+        <aside class="hero-right">
+            <div class="profile-wrapper">
+                <img src="Profile.png" alt="Foto de Violet" class="profile-img">
+                <div class="glow-effect"></div>
+                <div id="particles" class="particles" aria-hidden="true"></div>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 VioletDev · Code the Future with Neon Violet</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
